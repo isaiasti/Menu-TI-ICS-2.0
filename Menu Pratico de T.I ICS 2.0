@@ -1,0 +1,55 @@
+@echo off
+title Menu Pratico de T.I ICS 2.0
+color 0A
+
+:menu
+cls
+echo ==============================================
+echo         Menu Pratico de T.I ICS 2.0
+echo ==============================================
+echo  1. Exibir configuracao de IP (ipconfig /all)
+echo  2. Testar conexao com Google (ping 8.8.8.8)
+echo  3. Testar resolucao DNS (nslookup google.com)
+echo  4. Mostrar rotas da rede (tracert google.com)
+echo  5. Mostrar tabela de roteamento (route print)
+echo  6. Liberar IP atual (ipconfig /release)
+echo  7. Renovar IP (ipconfig /renew)
+echo  8. Testar portas abertas (netstat -an)
+echo  9. Ver conexoes ativas detalhadas (netstat -b)
+echo 10. Exibir ARP cache (arp -a)
+echo 11. Limpar ARP cache (arp -d *)
+echo 12. Verificar politicas de firewall (netsh advfirewall show allprofiles)
+echo 13. Desativar firewall (netsh advfirewall set allprofiles state off)
+echo 14. Ativar firewall (netsh advfirewall set allprofiles state on)
+echo 15. Exibir hosts ativos na rede local (arp -a)
+echo 16. Mostrar nome do computador (hostname)
+echo 17. Mostrar usuarios logados (query user)
+echo 18. Mostrar eventos de rede (eventvwr.msc)
+echo 19. Testar compartilhamentos de rede (net view)
+echo 20. Sair
+echo ==============================================
+set /p opcao="Escolha uma opcao: "
+
+if "%opcao%"=="1" ipconfig /all
+if "%opcao%"=="2" ping 8.8.8.8
+if "%opcao%"=="3" nslookup google.com
+if "%opcao%"=="4" tracert google.com
+if "%opcao%"=="5" route print
+if "%opcao%"=="6" ipconfig /release
+if "%opcao%"=="7" ipconfig /renew
+if "%opcao%"=="8" netstat -an
+if "%opcao%"=="9" netstat -b
+if "%opcao%"=="10" arp -a
+if "%opcao%"=="11" arp -d *
+if "%opcao%"=="12" netsh advfirewall show allprofiles
+if "%opcao%"=="13" netsh advfirewall set allprofiles state off
+if "%opcao%"=="14" netsh advfirewall set allprofiles state on
+if "%opcao%"=="15" arp -a
+if "%opcao%"=="16" hostname
+if "%opcao%"=="17" query user
+if "%opcao%"=="18" eventvwr.msc
+if "%opcao%"=="19" net view
+if "%opcao%"=="20" exit
+
+pause
+goto menu
