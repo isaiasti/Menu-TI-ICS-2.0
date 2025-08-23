@@ -39,6 +39,3 @@ O menu contém opções rápidas para executar comandos comuns como:
 
 Contribuições são bem-vindas! Caso queira adicionar novos comandos úteis, faça um fork do repositório e envie um Pull Request.
 
-## 📜 Licença
-
-Este projeto está sob a licença MIT - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
